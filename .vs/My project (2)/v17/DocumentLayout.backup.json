@@ -1,0 +1,278 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MyGame\\Project_STH\\My project (2)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|d:\\mygame\\project_sth\\my project (2)\\assets\\_project\\scripts\\recoilmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\recoilmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|d:\\mygame\\project_sth\\my project (2)\\assets\\_project\\scripts\\baseenemyai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\baseenemyai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|D:\\MyGame\\Project_STH\\My project (2)\\assets\\_project\\scripts\\mapgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\mapgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|D:\\MyGame\\Project_STH\\My project (2)\\assets\\_project\\scripts\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|D:\\MyGame\\Project_STH\\My project (2)\\assets\\_project\\scripts\\camerashake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\camerashake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|D:\\MyGame\\Project_STH\\My project (2)\\assets\\_project\\scripts\\talentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\talentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|D:\\MyGame\\Project_STH\\My project (2)\\assets\\_project\\scripts\\bossbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\bossbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|D:\\MyGame\\Project_STH\\My project (2)\\assets\\_project\\scripts\\playerstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\playerstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|D:\\MyGame\\Project_STH\\My project (2)\\assets\\_project\\scripts\\bosshealthui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\bosshealthui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|D:\\MyGame\\Project_STH\\My project (2)\\assets\\_project\\scripts\\talentcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\talentcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|D:\\MyGame\\Project_STH\\My project (2)\\assets\\_project\\scripts\\talentdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\talentdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|D:\\MyGame\\Project_STH\\My project (2)\\assets\\_project\\scripts\\talentui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\talentui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|D:\\MyGame\\Project_STH\\My project (2)\\assets\\_project\\scripts\\enemystats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\enemystats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|D:\\MyGame\\Project_STH\\My project (2)\\assets\\_project\\scripts\\bossstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\bossstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|D:\\MyGame\\Project_STH\\My project (2)\\assets\\_project\\scripts\\metamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\metamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|D:\\MyGame\\Project_STH\\My project (2)\\assets\\_project\\scripts\\guncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0F74257-F6B2-DCEA-FC51-AA11C694D4B0}|Assembly-CSharp.csproj|solutionrelative:assets\\_project\\scripts\\guncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RecoilMovement.cs",
+              "DocumentMoniker": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\RecoilMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\RecoilMovement.cs",
+              "ToolTip": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\RecoilMovement.cs",
+              "RelativeToolTip": "Assets\\_Project\\Scripts\\RecoilMovement.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAzwFYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T02:43:36.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BaseEnemyAI.cs",
+              "DocumentMoniker": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\BaseEnemyAI.cs",
+              "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\BaseEnemyAI.cs",
+              "ToolTip": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\BaseEnemyAI.cs",
+              "RelativeToolTip": "Assets\\_Project\\Scripts\\BaseEnemyAI.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAQwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T01:38:35.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MapGenerator.cs",
+              "DocumentMoniker": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\MapGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\MapGenerator.cs",
+              "ToolTip": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\MapGenerator.cs",
+              "RelativeToolTip": "Assets\\_Project\\Scripts\\MapGenerator.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAIwCsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T03:48:27.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CameraShake.cs",
+              "DocumentMoniker": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\CameraShake.cs",
+              "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\CameraShake.cs",
+              "ToolTip": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\CameraShake.cs",
+              "RelativeToolTip": "Assets\\_Project\\Scripts\\CameraShake.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T03:57:06.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TalentManager.cs",
+              "DocumentMoniker": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\TalentManager.cs",
+              "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\TalentManager.cs",
+              "ToolTip": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\TalentManager.cs",
+              "RelativeToolTip": "Assets\\_Project\\Scripts\\TalentManager.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T02:55:06.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TalentData.cs",
+              "DocumentMoniker": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\TalentData.cs",
+              "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\TalentData.cs",
+              "ToolTip": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\TalentData.cs",
+              "RelativeToolTip": "Assets\\_Project\\Scripts\\TalentData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T02:50:34.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TalentCard.cs",
+              "DocumentMoniker": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\TalentCard.cs",
+              "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\TalentCard.cs",
+              "ToolTip": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\TalentCard.cs",
+              "RelativeToolTip": "Assets\\_Project\\Scripts\\TalentCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T02:49:58.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TalentUI.cs",
+              "DocumentMoniker": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\TalentUI.cs",
+              "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\TalentUI.cs",
+              "ToolTip": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\TalentUI.cs",
+              "RelativeToolTip": "Assets\\_Project\\Scripts\\TalentUI.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAwCEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T02:32:15.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EnemyStats.cs",
+              "DocumentMoniker": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\EnemyStats.cs",
+              "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\EnemyStats.cs",
+              "ToolTip": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\EnemyStats.cs",
+              "RelativeToolTip": "Assets\\_Project\\Scripts\\EnemyStats.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T11:45:33.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Room.cs",
+              "DocumentMoniker": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\Room.cs",
+              "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\Room.cs",
+              "ToolTip": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\Room.cs",
+              "RelativeToolTip": "Assets\\_Project\\Scripts\\Room.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAIwDcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T11:41:42.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BossStats.cs",
+              "DocumentMoniker": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\BossStats.cs",
+              "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\BossStats.cs",
+              "ToolTip": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\BossStats.cs",
+              "RelativeToolTip": "Assets\\_Project\\Scripts\\BossStats.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T04:06:33.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BossBehavior.cs",
+              "DocumentMoniker": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\BossBehavior.cs",
+              "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\BossBehavior.cs",
+              "ToolTip": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\BossBehavior.cs",
+              "RelativeToolTip": "Assets\\_Project\\Scripts\\BossBehavior.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAQwEQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T04:02:00.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BossHealthUI.cs",
+              "DocumentMoniker": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\BossHealthUI.cs",
+              "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\BossHealthUI.cs",
+              "ToolTip": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\BossHealthUI.cs",
+              "RelativeToolTip": "Assets\\_Project\\Scripts\\BossHealthUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T09:34:59.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PlayerStats.cs",
+              "DocumentMoniker": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\PlayerStats.cs",
+              "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\PlayerStats.cs",
+              "ToolTip": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\PlayerStats.cs",
+              "RelativeToolTip": "Assets\\_Project\\Scripts\\PlayerStats.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAQwFYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T12:41:57.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GunController.cs",
+              "DocumentMoniker": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\GunController.cs",
+              "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\GunController.cs",
+              "ToolTip": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\GunController.cs",
+              "RelativeToolTip": "Assets\\_Project\\Scripts\\GunController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T04:00:22.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MetaManager.cs",
+              "DocumentMoniker": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\MetaManager.cs",
+              "RelativeDocumentMoniker": "Assets\\_Project\\Scripts\\MetaManager.cs",
+              "ToolTip": "D:\\MyGame\\Project_STH\\My project (2)\\Assets\\_Project\\Scripts\\MetaManager.cs",
+              "RelativeToolTip": "Assets\\_Project\\Scripts\\MetaManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T04:07:54.695Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

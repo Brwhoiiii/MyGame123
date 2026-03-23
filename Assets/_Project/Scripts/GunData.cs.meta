@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 521f14a1a2b5d0049b7180968d92f962
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - bulletPrefab: {fileID: 5128623454665812035, guid: cf8a0a1d2a31d6042afed4746c548dfc, type: 3}
+  - thrownPrefab: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
